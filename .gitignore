@@ -1,7 +1,9 @@
 .antigravity/
 .gemini/
 .vscode/
+.idea/
 node_modules/
+build/
 *.tmp
 *.temp
-.tempmediaStorage/
+jdk17/
