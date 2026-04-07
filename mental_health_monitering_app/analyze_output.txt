@@ -1,0 +1,942 @@
+﻿Analyzing mental_health_monitering_app...                       
+
+   info - Constructors for public widgets should have a named 'key' parameter - ai_insights_test.dart:9:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - ai_insights_test.dart:19:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - ai_insights_test.dart:21:3 - library_private_types_in_public_api
+warning - The value of the local variable 'insightsScreen' isn't used - ai_insights_test.dart:41:13 - unused_local_variable
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:41:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:126:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:130:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - ai_insights_test.dart:136:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:137:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - ai_insights_test.dart:139:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:140:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:143:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:145:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:146:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:149:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:151:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:156:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:157:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:159:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:161:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:169:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - ai_insights_test.dart:172:28 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - analyzer_demo.dart:11:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - analyzer_demo.dart:21:7 - use_key_in_widget_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:26:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:30:18 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:34:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:36:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:39:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:49:45 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:55:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:57:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:59:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:64:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:74:45 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:80:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:82:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:84:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:89:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:105:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:107:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:109:26 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - analyzer_demo.dart:120:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - analyzer_demo.dart:122:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:221:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:225:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - analyzer_demo.dart:231:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:232:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - analyzer_demo.dart:234:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:235:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:238:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:240:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:241:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:244:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:246:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:249:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:250:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:252:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:254:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:262:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_demo.dart:265:28 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - analyzer_test.dart:9:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - analyzer_test.dart:19:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - analyzer_test.dart:21:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:98:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:102:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - analyzer_test.dart:108:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:109:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - analyzer_test.dart:111:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:112:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:115:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:117:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:118:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:121:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:123:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:126:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:127:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:129:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:131:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:139:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - analyzer_test.dart:142:28 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - api_error_fix.dart:12:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - api_error_fix.dart:22:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - api_error_fix.dart:24:3 - library_private_types_in_public_api
+   info - Use 'const' for final variables initialized to a constant value - api_error_fix.dart:54:9 - prefer_const_declarations
+   info - Use 'const' for final variables initialized to a constant value - api_error_fix.dart:79:9 - prefer_const_declarations
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:270:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:274:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - api_error_fix.dart:280:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:281:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - api_error_fix.dart:283:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:284:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:287:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:289:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:290:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:293:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:295:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:300:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:301:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:303:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:305:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:313:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - api_error_fix.dart:316:28 - prefer_const_constructors
+warning - Unused import: 'package:mental_health_app/main.dart' - comprehensive_analysis.dart:3:8 - unused_import
+   info - Constructors for public widgets should have a named 'key' parameter - comprehensive_analysis.dart:12:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - comprehensive_analysis.dart:22:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - comprehensive_analysis.dart:24:3 - library_private_types_in_public_api
+   info - Use 'const' for final variables initialized to a constant value - comprehensive_analysis.dart:87:7 - prefer_const_declarations
+   info - Use 'const' for final variables initialized to a constant value - comprehensive_analysis.dart:102:7 - prefer_const_declarations
+   info - Uses 'await' on an instance of 'bool', which is not a subtype of 'Future' - comprehensive_analysis.dart:338:9 - await_only_futures
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:371:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:375:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - comprehensive_analysis.dart:381:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:382:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - comprehensive_analysis.dart:384:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:385:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:388:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:390:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:391:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:394:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:396:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:401:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:402:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:404:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:406:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:414:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_analysis.dart:417:28 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - comprehensive_test.dart:11:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - comprehensive_test.dart:21:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - comprehensive_test.dart:23:3 - library_private_types_in_public_api
+warning - The value of the local variable 'stressAnalyzer' isn't used - comprehensive_test.dart:108:15 - unused_local_variable
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:108:32 - prefer_const_constructors
+warning - The value of the local variable 'emotionAnalyzer' isn't used - comprehensive_test.dart:109:15 - unused_local_variable
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:109:33 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:151:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:155:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - comprehensive_test.dart:161:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:162:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - comprehensive_test.dart:164:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:165:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:168:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:170:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:171:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:174:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:176:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:179:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:180:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:182:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:184:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:192:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - comprehensive_test.dart:195:28 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - core_functionality_test.dart:10:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - core_functionality_test.dart:20:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - core_functionality_test.dart:22:3 - library_private_types_in_public_api
+warning - The operand can't be 'null', so the condition is always 'true' - core_functionality_test.dart:49:63 - unnecessary_null_comparison
+warning - The operand can't be 'null', so the condition is always 'true' - core_functionality_test.dart:50:69 - unnecessary_null_comparison
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:214:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:218:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - core_functionality_test.dart:224:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:225:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - core_functionality_test.dart:227:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:228:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:231:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:233:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:234:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:237:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:239:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:244:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:245:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:247:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:249:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:257:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - core_functionality_test.dart:260:28 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - firebase_gateway_test.dart:9:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - firebase_gateway_test.dart:19:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - firebase_gateway_test.dart:21:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:164:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:168:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - firebase_gateway_test.dart:174:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:175:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - firebase_gateway_test.dart:177:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:178:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:181:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:183:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:184:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:187:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:189:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:194:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:195:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:197:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:199:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:207:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test.dart:210:28 - prefer_const_constructors
+  error - Target of URI doesn't exist: 'firebase_options.dart' - firebase_gateway_test_fixed.dart:5:8 - uri_does_not_exist
+  error - Undefined name 'DefaultFirebaseOptions' - firebase_gateway_test_fixed.dart:10:14 - undefined_identifier
+   info - Constructors for public widgets should have a named 'key' parameter - firebase_gateway_test_fixed.dart:15:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - firebase_gateway_test_fixed.dart:25:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - firebase_gateway_test_fixed.dart:27:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:169:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:173:18 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:179:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:180:25 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - firebase_gateway_test_fixed.dart:182:40 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:186:24 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - firebase_gateway_test_fixed.dart:187:29 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:188:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:189:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:190:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:192:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:198:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:200:30 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - firebase_gateway_test_fixed.dart:207:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:208:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - firebase_gateway_test_fixed.dart:210:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:211:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:214:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:216:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:217:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:220:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:222:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:227:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:228:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:230:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:232:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:240:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - firebase_gateway_test_fixed.dart:243:28 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - full_feature_check.dart:11:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - full_feature_check.dart:21:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - full_feature_check.dart:23:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:221:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:225:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - full_feature_check.dart:231:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:232:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - full_feature_check.dart:234:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:235:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:238:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:240:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:241:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:244:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:246:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:251:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:252:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:254:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:256:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:264:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - full_feature_check.dart:267:28 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - gemini_diagnostic.dart:10:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - gemini_diagnostic.dart:20:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - gemini_diagnostic.dart:22:3 - library_private_types_in_public_api
+   info - Use 'const' for final variables initialized to a constant value - gemini_diagnostic.dart:69:7 - prefer_const_declarations
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:187:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:191:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - gemini_diagnostic.dart:197:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:198:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - gemini_diagnostic.dart:200:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:201:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:204:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:206:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:207:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:210:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:212:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:215:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:216:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:218:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:220:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:228:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_diagnostic.dart:231:28 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - gemini_integration_test.dart:10:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - gemini_integration_test.dart:20:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - gemini_integration_test.dart:22:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:148:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:152:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - gemini_integration_test.dart:158:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:159:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - gemini_integration_test.dart:161:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:162:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:165:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:167:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:168:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:171:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:173:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:178:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:179:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:181:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:183:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:191:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - gemini_integration_test.dart:194:28 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - general_gemini_test.dart:10:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - general_gemini_test.dart:20:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - general_gemini_test.dart:22:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:239:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:243:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - general_gemini_test.dart:249:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:250:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - general_gemini_test.dart:252:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:253:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:256:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:258:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:259:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:262:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:264:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:269:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:270:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:272:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:274:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:282:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - general_gemini_test.dart:285:28 - prefer_const_constructors
+   info - Don't invoke 'print' in production code - generate_app_icon.dart:60:3 - avoid_print
+   info - Constructors for public widgets should have a named 'key' parameter - immediate_gemini_fix.dart:10:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - immediate_gemini_fix.dart:20:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - immediate_gemini_fix.dart:22:3 - library_private_types_in_public_api
+   info - Use 'const' for final variables initialized to a constant value - immediate_gemini_fix.dart:145:9 - prefer_const_declarations
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:218:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:222:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - immediate_gemini_fix.dart:228:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:229:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - immediate_gemini_fix.dart:231:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:232:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:235:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:237:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:238:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:241:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:243:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:248:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:249:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:251:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:253:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:261:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - immediate_gemini_fix.dart:264:28 - prefer_const_constructors
+   info - Don't invoke 'print' in production code - lib\main.dart:24:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:28:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:30:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:32:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:36:3 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:39:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:41:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:101:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:105:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:107:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:123:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:126:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:129:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:150:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:155:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:160:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:162:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:184:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:198:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:201:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:207:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\minimal_login_screen.dart:27:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\minimal_login_screen.dart:43:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\minimal_login_screen.dart:45:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\minimal_login_screen.dart:48:7 - avoid_print
+   info - The import of 'package:flutter/foundation.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\screens\ai_crisis_assessment_screen.dart:2:8 - unnecessary_import
+   info - The parameter name 'sum' matches a visible type name - lib\screens\ai_emotional_insights_screen.dart:307:44 - avoid_types_as_parameter_names
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_emotional_insights_screen.dart:356:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_emotional_insights_screen.dart:366:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_emotional_insights_screen.dart:387:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_emotional_insights_screen.dart:598:44 - deprecated_member_use
+   info - The parameter name 'sum' matches a visible type name - lib\screens\ai_emotional_insights_screen.dart:693:47 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\ai_emotional_insights_screen.dart:710:59 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\ai_emotional_insights_screen.dart:715:66 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\ai_emotional_insights_screen.dart:744:47 - avoid_types_as_parameter_names
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:353:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:369:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:468:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:484:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:592:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:608:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:631:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:633:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:738:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:754:42 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\ai_insights_screen.dart:799:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\ai_insights_screen.dart:833:21 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:905:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:921:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:959:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:961:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_insights_screen.dart:970:48 - deprecated_member_use
+   info - Invalid use of a private type in a public API - lib\screens\ai_midmate_assistant_screen.dart:16:3 - library_private_types_in_public_api
+   info - Don't invoke 'print' in production code - lib\screens\ai_midmate_assistant_screen.dart:78:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\ai_midmate_assistant_screen.dart:79:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\ai_midmate_assistant_screen.dart:92:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\ai_midmate_assistant_screen.dart:97:7 - avoid_print
+   info - Use 'const' with the constructor to improve performance - lib\screens\ai_midmate_assistant_screen.dart:248:53 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_assistant_screen.dart:457:28 - deprecated_member_use
+   info - Invalid use of a private type in a public API - lib\screens\ai_midmate_dashboard.dart:16:3 - library_private_types_in_public_api
+   info - Don't invoke 'print' in production code - lib\screens\ai_midmate_dashboard.dart:85:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_dashboard.dart:381:63 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_dashboard.dart:526:34 - deprecated_member_use
+   info - Invalid use of a private type in a public API - lib\screens\ai_midmate_emotion_analyzer.dart:13:3 - library_private_types_in_public_api
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_emotion_analyzer.dart:321:69 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_emotion_analyzer.dart:385:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_emotion_analyzer.dart:508:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_emotion_analyzer.dart:577:59 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_emotion_analyzer.dart:579:63 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_emotion_analyzer.dart:580:63 - deprecated_member_use
+   info - Invalid use of a private type in a public API - lib\screens\ai_midmate_stress_analyzer.dart:13:3 - library_private_types_in_public_api
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_stress_analyzer.dart:496:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_stress_analyzer.dart:566:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_stress_analyzer.dart:635:59 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_stress_analyzer.dart:637:63 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_midmate_stress_analyzer.dart:638:63 - deprecated_member_use
+   info - The import of 'package:flutter/foundation.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\screens\ai_mood_prediction_screen.dart:2:8 - unnecessary_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_mood_prediction_screen.dart:204:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:620:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:621:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:802:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:803:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:854:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:855:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:878:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:909:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:910:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:953:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:954:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:1016:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_personality_assessment_screen.dart:1017:41 - deprecated_member_use
+   info - Unnecessary use of 'toList' in a spread - lib\screens\ai_personality_assessment_screen.dart:1525:22 - unnecessary_to_list_in_spreads
+   info - Unnecessary use of 'toList' in a spread - lib\screens\ai_personality_assessment_screen.dart:1550:26 - unnecessary_to_list_in_spreads
+   info - Unnecessary use of 'toList' in a spread - lib\screens\ai_personality_assessment_screen.dart:1576:26 - unnecessary_to_list_in_spreads
+   info - Unnecessary use of 'toList' in a spread - lib\screens\ai_personality_assessment_screen.dart:1602:26 - unnecessary_to_list_in_spreads
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_wellness_recommendations_screen.dart:317:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_wellness_recommendations_screen.dart:534:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_wellness_recommendations_screen.dart:535:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\bmi_calculator_screen.dart:186:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\bmi_calculator_screen.dart:801:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\bmi_calculator_screen.dart:913:67 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\breathing_exercise_screen.dart:293:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\breathing_exercise_screen.dart:294:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\breathing_exercise_screen.dart:299:71 - deprecated_member_use
+   info - Invalid use of a private type in a public API - lib\screens\chat_screen.dart:14:3 - library_private_types_in_public_api
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\community_forum_screen.dart:180:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\community_forum_screen.dart:420:50 - deprecated_member_use
+   info - The import of 'package:flutter/foundation.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\screens\comprehensive_ai_insights_screen.dart:2:8 - unnecessary_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\comprehensive_ai_insights_screen.dart:219:66 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\comprehensive_ai_insights_screen.dart:258:98 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\comprehensive_ai_insights_screen.dart:291:65 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\comprehensive_ai_insights_screen.dart:493:67 - deprecated_member_use
+   info - Invalid use of a private type in a public API - lib\screens\custom_ai_insights_dashboard_screen.dart:10:3 - library_private_types_in_public_api
+   info - Don't invoke 'print' in production code - lib\screens\custom_ai_insights_dashboard_screen.dart:97:7 - avoid_print
+   info - Use interpolation to compose strings and values - lib\screens\custom_ai_insights_dashboard_screen.dart:359:17 - prefer_interpolation_to_compose_strings
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard_screen.dart:1355:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\data_privacy_screen.dart:215:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\data_privacy_screen.dart:279:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\emotion_analysis_screen.dart:189:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\emotion_analysis_screen.dart:190:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\emotion_analysis_screen.dart:412:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\emotion_analysis_screen.dart:413:31 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\emotion_analysis_screen.dart:429:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\emotion_analysis_screen.dart:476:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\emotion_analysis_screen.dart:478:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\emotion_analysis_screen.dart:681:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\emotion_analysis_screen.dart:785:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\emotion_analysis_screen.dart:787:41 - deprecated_member_use
+   info - The import of 'package:flutter/foundation.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\screens\emotion_trend_prediction_screen.dart:2:8 - unnecessary_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:69:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:70:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:78:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:112:35 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\enhanced_dashboard_screen.dart:133:45 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:244:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:245:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:251:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:325:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:326:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:334:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:356:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:406:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:407:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:415:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:449:45 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\enhanced_dashboard_screen.dart:470:55 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:531:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:532:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:540:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:574:45 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\enhanced_dashboard_screen.dart:623:55 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:684:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:685:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:693:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:727:45 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\enhanced_dashboard_screen.dart:762:55 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:781:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:782:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:790:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:824:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:909:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:910:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:918:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:952:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:960:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1023:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1052:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1075:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1076:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1084:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1118:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1144:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1145:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1153:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1228:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1229:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1237:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1271:45 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\enhanced_dashboard_screen.dart:1390:55 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1409:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1410:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1418:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1452:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1653:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1654:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1660:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1701:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1702:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1708:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1749:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1750:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1756:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_dashboard_screen.dart:1794:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_meditation_screen.dart:112:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_meditation_screen.dart:163:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_meditation_screen.dart:250:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_meditation_screen.dart:337:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_personality_test_screen.dart:1296:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\enhanced_personality_test_screen.dart:1481:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\forgot_password_screen.dart:116:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\forgot_password_screen.dart:153:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\goal_tracking_screen.dart:223:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\goal_tracking_screen.dart:612:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\goal_tracking_screen.dart:627:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\goal_tracking_screen.dart:777:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\habit_tracker_screen.dart:284:40 - deprecated_member_use
+   info - The parameter name 'sum' matches a visible type name - lib\screens\habit_tracker_screen.dart:311:50 - avoid_types_as_parameter_names
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\habit_tracker_screen.dart:396:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\habit_tracker_screen.dart:488:26 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\habit_tracker_screen.dart:506:33 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\screens\hydration_tracker_screen.dart:45:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\hydration_tracker_screen.dart:310:19 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\hydration_tracker_screen.dart:371:77 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\hydration_tracker_screen.dart:416:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\hydration_tracker_screen.dart:435:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\hydration_tracker_screen.dart:436:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\hydration_tracker_screen.dart:562:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\hydration_tracker_screen.dart:563:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\hydration_tracker_screen.dart:628:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\hydration_tracker_screen.dart:629:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\hydration_tracker_screen.dart:696:63 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\hydration_tracker_screen.dart:747:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\hydration_tracker_screen.dart:748:52 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\screens\journal_analysis_screen.dart:209:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\journal_analysis_screen.dart:210:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\meditation_screen.dart:282:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\meditation_timer_screen.dart:266:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\meditation_timer_screen.dart:295:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\meditation_timer_screen.dart:382:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mental_health_resources_screen.dart:564:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mental_health_resources_screen.dart:613:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:218:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:297:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:381:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:382:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:390:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:511:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:512:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:520:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:532:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:619:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:622:26 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:633:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:692:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:693:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mindmate_enhanced_dashboard.dart:700:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mood_calendar_screen.dart:197:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mood_calendar_screen.dart:288:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mood_calendar_screen.dart:350:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\mood_calendar_screen.dart:358:32 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\screens\mood_tracking_screen.dart:230:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\mood_tracking_screen.dart:243:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\mood_tracking_screen.dart:248:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\mood_tracking_screen.dart:250:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\mood_tracking_screen.dart:267:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\mood_tracking_screen.dart:275:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\mood_tracking_screen.dart:291:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\mood_tracking_screen.dart:295:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\mood_tracking_screen.dart:296:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\onboarding_screen.dart:222:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\personality_assessment_screen.dart:432:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_management_screen.dart:183:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_management_screen.dart:195:74 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_screen.dart:660:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_screen.dart:828:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_screen.dart:846:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_screen.dart:865:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_screen.dart:885:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_screen.dart:888:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile_screen.dart:900:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\progress_reports_screen.dart:630:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\progress_reports_screen.dart:679:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\progress_reports_screen.dart:752:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\progress_reports_screen.dart:794:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\progress_reports_screen.dart:855:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\progress_reports_screen.dart:913:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\progress_reports_screen.dart:988:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\progress_reports_screen.dart:1029:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\progress_reports_screen.dart:1181:24 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\progress_reports_screen.dart:1183:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\progress_reports_screen.dart:1202:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\questionnaire_screen.dart:495:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\questionnaire_screen.dart:519:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\questionnaire_screen.dart:605:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\questionnaire_screen.dart:610:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\questionnaire_screen.dart:621:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\questionnaire_screen.dart:720:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\questionnaire_screen.dart:874:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\questionnaire_screen.dart:927:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\questionnaire_screen.dart:955:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\questionnaire_screen.dart:957:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\questionnaire_screen.dart:985:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\recommendations_screen.dart:185:54 - deprecated_member_use
+   info - Unnecessary use of 'toList' in a spread - lib\screens\recommendations_screen.dart:242:28 - unnecessary_to_list_in_spreads
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\recommendations_screen.dart:357:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\recommendations_screen.dart:370:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\recommendations_screen.dart:407:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\recommendations_screen.dart:409:61 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\screens\reminder_system_screen.dart:159:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\reminder_system_screen.dart:236:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\reminder_system_screen.dart:354:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\reminder_system_screen.dart:445:44 - deprecated_member_use
+warning - The declaration '_getCategoryColor' isn't referenced - lib\screens\reminder_system_screen.dart:1169:9 - unused_element
+warning - The declaration '_deleteReminder' isn't referenced - lib\screens\reminder_system_screen.dart:1186:8 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\sleep_tracker_screen.dart:771:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\sleep_tracker_screen.dart:785:40 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\screens\stats_screen.dart:141:7 - avoid_print
+warning - The declaration '_generateSampleData' isn't referenced - lib\screens\stats_screen.dart:154:30 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stats_screen.dart:466:64 - deprecated_member_use
+warning - The declaration '_buildMoodIndicator' isn't referenced - lib\screens\stats_screen.dart:599:10 - unused_element
+warning - The declaration '_buildMoodLegendItem' isn't referenced - lib\screens\stats_screen.dart:615:10 - unused_element
+warning - Unused import: 'dart:ui' - lib\screens\stress_anxiety_assessment_screen.dart:2:8 - unused_import
+warning - Unused import: 'dart:io' - lib\screens\stress_anxiety_assessment_screen.dart:11:8 - unused_import
+warning - Unused import: 'package:path_provider/path_provider.dart' - lib\screens\stress_anxiety_assessment_screen.dart:12:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stress_anxiety_assessment_screen.dart:737:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stress_anxiety_assessment_screen.dart:877:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stress_anxiety_assessment_screen.dart:930:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stress_management_screen.dart:65:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stress_management_screen.dart:66:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stress_management_screen.dart:256:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stress_management_screen.dart:257:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stress_management_screen.dart:263:26 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stress_management_screen.dart:271:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stress_management_screen.dart:323:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stress_management_screen.dart:324:25 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stress_management_screen.dart:330:24 - deprecated_member_use
+warning - The value of the local variable 'firestore' isn't used - lib\screens\system_diagnostics_screen.dart:176:13 - unused_local_variable
+warning - The value of the local variable 'screenName' isn't used - lib\screens\system_diagnostics_screen.dart:409:18 - unused_local_variable
+   info - Don't invoke 'print' in production code - lib\screens\trend_analysis_screen.dart:119:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\trend_analysis_screen.dart:256:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\trend_analysis_screen.dart:385:36 - deprecated_member_use
+warning - Unused import: 'meditation_screen.dart' - lib\screens\wellness_screen.dart:8:8 - unused_import
+warning - The declaration '_showMeditationTechniquesDialog' isn't referenced - lib\screens\wellness_screen.dart:42:8 - unused_element
+warning - The declaration '_showVideoMeditationOptions' isn't referenced - lib\screens\wellness_screen.dart:209:8 - unused_element
+warning - The declaration '_showAnimationMeditationOptions' isn't referenced - lib\screens\wellness_screen.dart:266:8 - unused_element
+warning - The declaration '_showMindfulnessTechniqueDialog' isn't referenced - lib\screens\wellness_screen.dart:482:8 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\wellness_screen.dart:1111:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\wellness_screen.dart:1461:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\wellness_screen.dart:1514:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\wellness_screen.dart:1656:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\wellness_screen.dart:1893:41 - deprecated_member_use
+warning - The value of the field '_contextManager' isn't used - lib\services\ai_midmate_assistant_service.dart:15:38 - unused_field
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:115:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:119:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:136:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:147:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:189:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:218:15 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:225:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:229:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:231:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:269:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:298:15 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:305:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:309:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:311:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:372:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:477:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:584:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_midmate_assistant_service.dart:604:7 - avoid_print
+warning - The value of the local variable 'moodInt' isn't used - lib\services\ai_model_service.dart:107:13 - unused_local_variable
+warning - The operand can't be 'null', so the condition is always 'true' - lib\services\ai_service.dart:94:53 - unnecessary_null_comparison
+warning - Unused import: 'dart:convert' - lib\services\conversation_context_manager.dart:1:8 - unused_import
+warning - The value of the local variable 'role' isn't used - lib\services\conversation_context_manager.dart:87:13 - unused_local_variable
+warning - The value of the local variable 'content' isn't used - lib\services\conversation_context_manager.dart:88:13 - unused_local_variable
+warning - Two elements in a set literal shouldn't be equal - lib\services\conversation_context_manager.dart:146:53 - equal_elements_in_set
+   info - Don't invoke 'print' in production code - lib\services\dataset_service.dart:21:7 - avoid_print
+warning - The value of the field '_contextManager' isn't used - lib\services\gemini_mental_health_chatbot.dart:12:43 - unused_field
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:74:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:76:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:79:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:126:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:127:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:132:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:175:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:176:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:181:7 - avoid_print
+   info - Use 'const' for final variables initialized to a constant value - lib\services\gemini_service.dart:188:5 - prefer_const_declarations
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:189:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:193:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:198:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:204:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:208:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:218:9 - avoid_print
+   info - Use 'const' for final variables initialized to a constant value - lib\services\gemini_service.dart:225:7 - prefer_const_declarations
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:260:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:261:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:268:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:269:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:280:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:283:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:287:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\gemini_service.dart:291:7 - avoid_print
+warning - The declaration '_toDoubleSafe' isn't referenced - lib\services\pro_ai_service.dart:1246:17 - unused_element
+warning - The left operand can't be null, so the right operand is never executed - lib\services\pro_ai_service.dart:1506:63 - dead_null_aware_expression
+warning - The left operand can't be null, so the right operand is never executed - lib\services\pro_ai_service.dart:1515:75 - dead_null_aware_expression
+warning - The left operand can't be null, so the right operand is never executed - lib\services\pro_ai_service.dart:1516:73 - dead_null_aware_expression
+warning - Unused import: 'package:mental_health_app/screens/meditation_timer_screen.dart' - meditation_timer_test.dart:3:8 - unused_import
+   info - Constructors for public widgets should have a named 'key' parameter - meditation_timer_test.dart:9:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - meditation_timer_test.dart:19:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - meditation_timer_test.dart:21:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:41:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:47:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:53:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:59:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:65:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:71:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:77:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:83:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:89:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:95:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:128:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:137:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:139:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:145:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:146:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:148:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:150:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:151:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:153:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:155:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:156:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:158:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:163:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:164:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:171:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:173:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:180:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:183:23 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - meditation_timer_test.dart:185:35 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:186:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:189:36 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:192:35 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:195:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:196:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:199:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:201:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:205:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:208:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - meditation_timer_test.dart:216:26 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - mindmate_pro_verification.dart:11:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - mindmate_pro_verification.dart:21:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - mindmate_pro_verification.dart:23:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:185:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:189:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - mindmate_pro_verification.dart:195:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:196:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - mindmate_pro_verification.dart:198:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:199:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:202:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:204:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:205:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:208:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:210:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:215:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:216:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:218:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:220:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:228:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - mindmate_pro_verification.dart:231:28 - prefer_const_constructors
+warning - Unused import: 'package:mental_health_app/screens/ai_personality_assessment_screen.dart' - personality_assessment_test.dart:3:8 - unused_import
+   info - Constructors for public widgets should have a named 'key' parameter - personality_assessment_test.dart:9:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - personality_assessment_test.dart:19:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - personality_assessment_test.dart:21:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:42:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:48:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:54:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:60:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:66:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:72:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:78:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:84:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:115:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:124:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:126:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:132:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:133:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:135:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:137:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:138:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:140:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:142:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:143:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:145:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:150:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:151:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:157:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:159:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:166:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:169:23 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - personality_assessment_test.dart:171:35 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:172:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:175:36 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:178:35 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:181:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:182:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:185:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:187:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:191:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:194:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - personality_assessment_test.dart:202:26 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - psychological_capabilities_test.dart:10:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - psychological_capabilities_test.dart:20:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - psychological_capabilities_test.dart:22:3 - library_private_types_in_public_api
+warning - The value of the field '_geminiService' isn't used - psychological_capabilities_test.dart:26:23 - unused_field
+   info - Use 'isNotEmpty' instead of 'length' to test whether the collection is empty - psychological_capabilities_test.dart:198:60 - prefer_is_empty
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:233:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:237:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - psychological_capabilities_test.dart:243:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:244:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - psychological_capabilities_test.dart:246:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:247:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:250:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:252:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:253:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:256:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:258:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:263:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:264:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:266:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:268:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:276:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - psychological_capabilities_test.dart:279:28 - prefer_const_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - simple_assistant_test.dart:9:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - simple_assistant_test.dart:19:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - simple_assistant_test.dart:21:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:118:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:122:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - simple_assistant_test.dart:128:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:129:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - simple_assistant_test.dart:131:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:132:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:135:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:137:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:138:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:141:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:143:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:146:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:147:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:149:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:151:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:159:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - simple_assistant_test.dart:162:28 - prefer_const_constructors
+warning - Unused import: 'package:firebase_core/firebase_core.dart' - test\ai_diagnostic_simple.dart:5:8 - unused_import
+  error - Target of URI doesn't exist: './mock_firebase.dart' - test\ai_diagnostic_simple.dart:6:8 - uri_does_not_exist
+   info - Don't invoke 'print' in production code - test\ai_diagnostic_simple.dart:19:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\ai_diagnostic_simple.dart:22:7 - avoid_print
+warning - Unused import: 'package:mental_health_app/services/ai_midmate_assistant_service.dart' - test\mindmate_assistant_mock_test.dart:2:8 - unused_import
+   info - Don't invoke 'print' in production code - test\mindmate_assistant_mock_test.dart:22:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\mindmate_assistant_mock_test.dart:23:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\mindmate_assistant_mock_test.dart:65:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\mindmate_assistant_test.dart:21:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\mindmate_assistant_test.dart:22:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\mindmate_assistant_test.dart:34:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\mindmate_assistant_test.dart:64:9 - avoid_print
+   info - Don't invoke 'print' in production code - test\mindmate_assistant_test.dart:65:9 - avoid_print
+   info - Don't invoke 'print' in production code - test\mindmate_assistant_test.dart:76:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\mindmate_assistant_test.dart:93:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\mindmate_assistant_test.dart:110:7 - avoid_print
+warning - The value of the local variable 'nullTimestamp' isn't used - test\timestamp_conversion_test.dart:25:13 - unused_local_variable
+   info - Constructors for public widgets should have a named 'key' parameter - test_assistant_direct.dart:9:7 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter - test_assistant_direct.dart:19:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - test_assistant_direct.dart:21:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:122:16 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:126:18 - prefer_const_constructors
+   info - The 'child' argument should be last in widget constructor invocations - test_assistant_direct.dart:132:15 - sort_child_properties_last
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:133:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - test_assistant_direct.dart:135:31 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:136:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:139:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:141:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:142:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:145:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:147:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:150:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:151:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:153:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:155:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:163:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_assistant_direct.dart:166:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_gemini_api.dart:7:10 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_gemini_api.dart:15:12 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - test_gemini_api.dart:16:13 - prefer_const_constructors
+   info - Invalid use of a private type in a public API - test_gemini_api.dart:25:3 - library_private_types_in_public_api
+   info - Don't invoke 'print' in production code - test_gemini_service.dart:4:3 - avoid_print
+   info - Don't invoke 'print' in production code - test_gemini_service.dart:9:3 - avoid_print
+   info - Don't invoke 'print' in production code - test_gemini_service.dart:13:3 - avoid_print
+   info - Don't invoke 'print' in production code - test_gemini_service.dart:16:5 - avoid_print
+   info - Don't invoke 'print' in production code - test_gemini_service.dart:17:5 - avoid_print
+   info - Don't invoke 'print' in production code - test_gemini_service.dart:19:5 - avoid_print
+
+flutter : 919 issues 
+found. (ran in 12.9s)
+At line:1 char:1
++ flutter analyze 
+--no-pub 2>&1 | 
+Out-File -FilePath 
+"analyze_output.tx ...
++ ~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+    + CategoryInfo      
+        : NotSpecified: 
+(9    19 issues found. 
+(ran     in 
+12.9s):String) []    , 
+RemoteException
+    + 
+FullyQualifiedError    
+Id : NativeCommandErr   
+ or
+ 

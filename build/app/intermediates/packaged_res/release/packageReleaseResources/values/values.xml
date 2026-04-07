@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">871402910145</string>
+    <string name="google_api_key" translatable="false">AIzaSyAg8vpOks5xgA9RKtpIx_5EVcBojLzw6po</string>
+    <string name="google_app_id" translatable="false">1:871402910145:android:d7ab2e301deada20cc7f40</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAg8vpOks5xgA9RKtpIx_5EVcBojLzw6po</string>
+    <string name="google_storage_bucket" translatable="false">mental-health-monitering-app.firebasestorage.app</string>
+    <string name="project_id" translatable="false">mental-health-monitering-app</string>
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>

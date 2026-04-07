@@ -1,0 +1,75 @@
+plugins {
+    id("com.android.application")
+    id("kotlin-android")
+    // ✅ Add this line for Firebase configuration
+    id("com.google.gms.google-services")
+    // ✅ Add Flutter Gradle plugin (must be last)
+    id("dev.flutter.flutter-gradle-plugin")
+}
+
+android {
+    namespace = "com.example.mental_health_monitering_app"
+    compileSdk = flutter.compileSdkVersion
+    // ndkVersion disabled to avoid unnecessary NDK download
+    // ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
+        coreLibraryDesugaringEnabled true
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_21.toString()
+    }
+
+    dexOptions {
+        javaMaxHeapSize "4g"
+        preDexLibraries = false
+    }
+
+    defaultConfig {
+        // ✅ This should match your Firebase "package name"
+        applicationId = "com.example.mental_health_monitering_app"
+        minSdk = 23  // ✅ Minimum recommended for Firebase
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+        multiDexEnabled = true // ✅ Important for Firebase Auth & Firestore
+    }
+
+    buildTypes {
+        release {
+            // Signing with debug key for now
+            signingConfig = signingConfigs.getByName("debug")
+            // Disable R8 to prevent OutOfMemoryError
+            minifyEnabled false
+            shrinkResources false
+        }
+    }
+
+    packagingOptions {
+        resources {
+            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+dependencies {
+    implementation("org.jetbrains.kotlin:kotlin-stdlib:2.1.0")
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.0.3")
+
+    // ✅ Firebase dependencies
+    implementation(platform("com.google.firebase:firebase-bom:33.1.2"))
+    implementation("com.google.firebase:firebase-analytics")
+    implementation("com.google.firebase:firebase-auth")
+    implementation("com.google.firebase:firebase-firestore")
+    implementation("com.google.firebase:firebase-storage")
+
+    // ✅ Required for MultiDex if your app grows large
+    implementation("androidx.multidex:multidex:2.0.1")
+}

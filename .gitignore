@@ -1,0 +1,7 @@
+.antigravity/
+.gemini/
+.vscode/
+node_modules/
+*.tmp
+*.temp
+.tempmediaStorage/

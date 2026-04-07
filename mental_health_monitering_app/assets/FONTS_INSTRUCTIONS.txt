@@ -1,0 +1,22 @@
+Poppins Font Installation Instructions
+=====================================
+
+To enable high refresh rate support and smooth animations with the Poppins font:
+
+1. Download the Poppins font family from Google Fonts:
+   https://fonts.google.com/specimen/Poppins
+
+2. Extract the following font files:
+   - Poppins-Regular.ttf
+   - Poppins-Bold.ttf
+   - Poppins-SemiBold.ttf
+   - Poppins-Medium.ttf
+
+3. Place these files in this directory (assets/fonts/)
+
+4. The app will automatically use these local fonts for better performance
+
+This improves app performance by:
+- Reducing network requests for web fonts
+- Enabling smoother animations with local font assets
+- Supporting high refresh rate displays more effectively
